@@ -25,7 +25,7 @@ The [run configuration](results/config.json) and [source manifest](results/sourc
 
 ## Demo
 
-The interactive [demo source](demo/index.html) runs in a browser with static files. Choose a target, comparison cohort, or metric. The gallery shows matched base, ESD-x, and UCE outputs from the run. The optional negative-prompt comparison is available as measured scores.
+Explore the [live demo on GitHub Pages](https://anulengure5.github.io/stable-diffusion-concept-unlearning/). Choose a target, comparison cohort, or metric. The gallery shows matched base, ESD-x, and UCE outputs from the run. The optional negative-prompt comparison is available as measured scores. GitHub Pages serves the [static demo source](docs/index.html) from the docs directory.
 
 ## Scope
 
@@ -38,5 +38,3 @@ The study tests style suppression on a small set of held-out prompts. CLIP class
 - [Stable Diffusion v1.4 model card](https://huggingface.co/CompVis/stable-diffusion-v1-4)
 - [COCO 2017 validation metadata](https://huggingface.co/datasets/phiyodr/coco2017)
 - [CLIP](https://arxiv.org/abs/2103.00020)
-
-[Hosted interactive demo](https://concept-unlearning-diffusion.anurag-5991.chatgpt.site)
