@@ -1,0 +1,8 @@
+*.zip
+*.safetensors
+*.ckpt
+*.pt
+.ipynb_checkpoints/
+__pycache__/
+.env
+.env.*

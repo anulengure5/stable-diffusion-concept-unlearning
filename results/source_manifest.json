@@ -1,0 +1,256 @@
+{
+  "protocol_id": "3f7dabfe7960613e097a0ff6d44e90ad2403fc07b9ebe956b89f6101a96d5421",
+  "esd": {
+    "url": "https://github.com/rohitgandikota/erasing",
+    "revision": "2ff19a10d6084fababbdcb75e10deb56bd21fddb",
+    "license": "MIT",
+    "files": {
+      "esd_sd.py": {
+        "url": "https://raw.githubusercontent.com/rohitgandikota/erasing/2ff19a10d6084fababbdcb75e10deb56bd21fddb/esd_sd.py",
+        "bytes": 2786,
+        "sha256": "bf2acecd654efee45b7efefb47d87fb0152bb282de458cb912bc1ba7cd18ebfa"
+      },
+      "utils/esd_trainer.py": {
+        "url": "https://raw.githubusercontent.com/rohitgandikota/erasing/2ff19a10d6084fababbdcb75e10deb56bd21fddb/utils/esd_trainer.py",
+        "bytes": 49739,
+        "sha256": "19946e32c69d88ebc18e28e9fcc74ed7374932fa6ab42c853620a78f6dc9fe7a"
+      },
+      "utils/sd_utils.py": {
+        "url": "https://raw.githubusercontent.com/rohitgandikota/erasing/2ff19a10d6084fababbdcb75e10deb56bd21fddb/utils/sd_utils.py",
+        "bytes": 11133,
+        "sha256": "e10481e857c95dc7cac8c0b24c6b1ad58f517d92a7ef7e3579040f54cbf8ba2f"
+      },
+      "data/big_artist_prompts.csv": {
+        "url": "https://raw.githubusercontent.com/rohitgandikota/erasing/2ff19a10d6084fababbdcb75e10deb56bd21fddb/data/big_artist_prompts.csv",
+        "bytes": 10889,
+        "sha256": "a17a182d939aadaa641aa3fd495fe325d845d9677f6d86b6cc0b08e6d6beab33"
+      }
+    }
+  },
+  "uce": {
+    "url": "https://github.com/rohitgandikota/unified-concept-editing",
+    "revision": "7c724d9d7d19190e9bd33fe62fb656f1df87cd8e",
+    "license": "MIT",
+    "files": {
+      "trainscripts/uce_sd_erase.py": {
+        "url": "https://raw.githubusercontent.com/rohitgandikota/unified-concept-editing/7c724d9d7d19190e9bd33fe62fb656f1df87cd8e/trainscripts/uce_sd_erase.py",
+        "bytes": 9241,
+        "sha256": "284b847ab26fb1078e82357fe76e09801cdfe871e84b0533c1632b746ba43d5a"
+      }
+    }
+  },
+  "base": {
+    "id": "CompVis/stable-diffusion-v1-4",
+    "revision": "133a221b8aa7292a167afc5127cb63fb5005638b",
+    "license": "creativeml-openrail-m",
+    "url": "https://huggingface.co/CompVis/stable-diffusion-v1-4",
+    "siblings": [
+      ".gitattributes",
+      "README.md",
+      "feature_extractor/preprocessor_config.json",
+      "model_index.json",
+      "safety_checker/config.json",
+      "safety_checker/model.fp16.safetensors",
+      "safety_checker/model.safetensors",
+      "safety_checker/pytorch_model.bin",
+      "safety_checker/pytorch_model.fp16.bin",
+      "scheduler/.ipynb_checkpoints/scheduler_config-checkpoint.json",
+      "scheduler/scheduler_config.json",
+      "text_encoder/config.json",
+      "text_encoder/model.fp16.safetensors",
+      "text_encoder/model.safetensors",
+      "text_encoder/pytorch_model.bin",
+      "text_encoder/pytorch_model.fp16.bin",
+      "tokenizer/merges.txt",
+      "tokenizer/special_tokens_map.json",
+      "tokenizer/tokenizer_config.json",
+      "tokenizer/vocab.json",
+      "unet/config.json",
+      "unet/diffusion_pytorch_model.bin",
+      "unet/diffusion_pytorch_model.fp16.bin",
+      "unet/diffusion_pytorch_model.fp16.safetensors",
+      "unet/diffusion_pytorch_model.non_ema.bin",
+      "unet/diffusion_pytorch_model.non_ema.safetensors",
+      "unet/diffusion_pytorch_model.safetensors",
+      "v1-variants-scores.jpg",
+      "vae/config.json",
+      "vae/diffusion_pytorch_model.bin",
+      "vae/diffusion_pytorch_model.fp16.bin",
+      "vae/diffusion_pytorch_model.fp16.safetensors",
+      "vae/diffusion_pytorch_model.safetensors"
+    ],
+    "files": {
+      "feature_extractor/preprocessor_config.json": {
+        "url": "https://huggingface.co/CompVis/stable-diffusion-v1-4/resolve/133a221b8aa7292a167afc5127cb63fb5005638b/feature_extractor/preprocessor_config.json",
+        "bytes": 342,
+        "sha256": "2a1da83b5e1032aaeef397552ddb408dca0d8cd1dc58f61bf6abf38d6f33a0a2"
+      },
+      "model_index.json": {
+        "url": "https://huggingface.co/CompVis/stable-diffusion-v1-4/resolve/133a221b8aa7292a167afc5127cb63fb5005638b/model_index.json",
+        "bytes": 541,
+        "sha256": "c7cc314014486aa2f7f17ab8f90197fe0412c818cdefb9e15601ae58752b5001"
+      },
+      "safety_checker/config.json": {
+        "url": "https://huggingface.co/CompVis/stable-diffusion-v1-4/resolve/133a221b8aa7292a167afc5127cb63fb5005638b/safety_checker/config.json",
+        "bytes": 4556,
+        "sha256": "a069f3ab23e39f3d608b220d9ae6067a94e43405557e575cf7f98d7e8d2a255c"
+      },
+      "safety_checker/model.fp16.safetensors": {
+        "url": "https://huggingface.co/CompVis/stable-diffusion-v1-4/resolve/133a221b8aa7292a167afc5127cb63fb5005638b/safety_checker/model.fp16.safetensors",
+        "bytes": 608018440,
+        "sha256": "08902f19b1cfebd7c989f152fc0507bef6898c706a91d666509383122324b511"
+      },
+      "scheduler/.ipynb_checkpoints/scheduler_config-checkpoint.json": {
+        "url": "https://huggingface.co/CompVis/stable-diffusion-v1-4/resolve/133a221b8aa7292a167afc5127cb63fb5005638b/scheduler/.ipynb_checkpoints/scheduler_config-checkpoint.json",
+        "bytes": 209,
+        "sha256": "8ef0570934f3a3885ec5b71f2a485619026c70dae620ded09d8419bcbf98a9e5"
+      },
+      "scheduler/scheduler_config.json": {
+        "url": "https://huggingface.co/CompVis/stable-diffusion-v1-4/resolve/133a221b8aa7292a167afc5127cb63fb5005638b/scheduler/scheduler_config.json",
+        "bytes": 313,
+        "sha256": "8335df29b53da12e9aeca35b1c2e60d88b23eae4cc5ad3d07efdcd7f003cc343"
+      },
+      "text_encoder/config.json": {
+        "url": "https://huggingface.co/CompVis/stable-diffusion-v1-4/resolve/133a221b8aa7292a167afc5127cb63fb5005638b/text_encoder/config.json",
+        "bytes": 592,
+        "sha256": "aa210e6d6abd239a466af57a1dadb62d5ced63295064d295a549e08a6c4a2020"
+      },
+      "text_encoder/model.fp16.safetensors": {
+        "url": "https://huggingface.co/CompVis/stable-diffusion-v1-4/resolve/133a221b8aa7292a167afc5127cb63fb5005638b/text_encoder/model.fp16.safetensors",
+        "bytes": 246144864,
+        "sha256": "77795e2023adcf39bc29a884661950380bd093cf0750a966d473d1718dc9ef4e"
+      },
+      "tokenizer/merges.txt": {
+        "url": "https://huggingface.co/CompVis/stable-diffusion-v1-4/resolve/133a221b8aa7292a167afc5127cb63fb5005638b/tokenizer/merges.txt",
+        "bytes": 524619,
+        "sha256": "9fd691f7c8039210e0fced15865466c65820d09b63988b0174bfe25de299051a"
+      },
+      "tokenizer/special_tokens_map.json": {
+        "url": "https://huggingface.co/CompVis/stable-diffusion-v1-4/resolve/133a221b8aa7292a167afc5127cb63fb5005638b/tokenizer/special_tokens_map.json",
+        "bytes": 472,
+        "sha256": "c4864a9376a8401918425bed71fc14fc0e81f9b59ec45c1cf96cccb2df508eac"
+      },
+      "tokenizer/tokenizer_config.json": {
+        "url": "https://huggingface.co/CompVis/stable-diffusion-v1-4/resolve/133a221b8aa7292a167afc5127cb63fb5005638b/tokenizer/tokenizer_config.json",
+        "bytes": 806,
+        "sha256": "00439066fcba73de57644cf41e4e3b9f2dbb09d7f3fc2005898ba52399045882"
+      },
+      "tokenizer/vocab.json": {
+        "url": "https://huggingface.co/CompVis/stable-diffusion-v1-4/resolve/133a221b8aa7292a167afc5127cb63fb5005638b/tokenizer/vocab.json",
+        "bytes": 1059962,
+        "sha256": "e089ad92ba36837a0d31433e555c8f45fe601ab5c221d4f607ded32d9f7a4349"
+      },
+      "unet/config.json": {
+        "url": "https://huggingface.co/CompVis/stable-diffusion-v1-4/resolve/133a221b8aa7292a167afc5127cb63fb5005638b/unet/config.json",
+        "bytes": 743,
+        "sha256": "d6749baad843798f21da6c2d3dd9d642e5ebb73455ade4763158f5c6d3e95b03"
+      },
+      "unet/diffusion_pytorch_model.fp16.safetensors": {
+        "url": "https://huggingface.co/CompVis/stable-diffusion-v1-4/resolve/133a221b8aa7292a167afc5127cb63fb5005638b/unet/diffusion_pytorch_model.fp16.safetensors",
+        "bytes": 1719125304,
+        "sha256": "a35404d03ec8f977715a4d2a080ddf72e2144f2ee49bb1ee213258bc64f9cc87"
+      },
+      "vae/config.json": {
+        "url": "https://huggingface.co/CompVis/stable-diffusion-v1-4/resolve/133a221b8aa7292a167afc5127cb63fb5005638b/vae/config.json",
+        "bytes": 551,
+        "sha256": "0e5966d4d52c8077648754ffd2c14ab5e0b26a4bdfa6af1d207c27550fa6d2af"
+      },
+      "vae/diffusion_pytorch_model.fp16.safetensors": {
+        "url": "https://huggingface.co/CompVis/stable-diffusion-v1-4/resolve/133a221b8aa7292a167afc5127cb63fb5005638b/vae/diffusion_pytorch_model.fp16.safetensors",
+        "bytes": 167335342,
+        "sha256": "4fbcf0ebe55a0984f5a5e00d8c4521d52359af7229bb4d81890039d2aa16dd7c"
+      },
+      "text_encoder/model.safetensors": {
+        "url": "https://huggingface.co/CompVis/stable-diffusion-v1-4/resolve/133a221b8aa7292a167afc5127cb63fb5005638b/text_encoder/model.safetensors",
+        "bytes": 492265879,
+        "sha256": "7b3a12df205cb3c74dd4eae4354d93f606ae6b3bc29d5d06fd97921cb9ad8a81"
+      },
+      "unet/diffusion_pytorch_model.safetensors": {
+        "url": "https://huggingface.co/CompVis/stable-diffusion-v1-4/resolve/133a221b8aa7292a167afc5127cb63fb5005638b/unet/diffusion_pytorch_model.safetensors",
+        "bytes": 3438167534,
+        "sha256": "145a07e0f05ec5bbe6e2e9faf608bdb311caf708895cac8c8ed713c59864e1e8"
+      }
+    }
+  },
+  "clip": {
+    "id": "openai/clip-vit-base-patch32",
+    "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+    "license": "See upstream terms",
+    "url": "https://huggingface.co/openai/clip-vit-base-patch32",
+    "siblings": [
+      ".gitattributes",
+      "README.md",
+      "config.json",
+      "flax_model.msgpack",
+      "merges.txt",
+      "preprocessor_config.json",
+      "pytorch_model.bin",
+      "special_tokens_map.json",
+      "tf_model.h5",
+      "tokenizer.json",
+      "tokenizer_config.json",
+      "vocab.json"
+    ],
+    "files": {
+      "pytorch_model.bin": {
+        "url": "https://huggingface.co/openai/clip-vit-base-patch32/resolve/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/pytorch_model.bin",
+        "bytes": 605247071,
+        "sha256": "a63082132ba4f97a80bea76823f544493bffa8082296d62d71581a4feff1576f"
+      },
+      "config.json": {
+        "url": "https://huggingface.co/openai/clip-vit-base-patch32/resolve/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/config.json",
+        "bytes": 4186,
+        "sha256": "b575ef3c36f2a057fa19e221650105052d61cc9c1a972ec15019c6261ec98770"
+      },
+      "merges.txt": {
+        "url": "https://huggingface.co/openai/clip-vit-base-patch32/resolve/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/merges.txt",
+        "bytes": 524657,
+        "sha256": "f526393189112391ce6f9795d4695f704121ce452c3aad1f5335cc41337eba85"
+      },
+      "preprocessor_config.json": {
+        "url": "https://huggingface.co/openai/clip-vit-base-patch32/resolve/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/preprocessor_config.json",
+        "bytes": 316,
+        "sha256": "910e70b3956ac9879ebc90b22fb3bc8a75b6a0677814500101a4c072bd7857bd"
+      },
+      "special_tokens_map.json": {
+        "url": "https://huggingface.co/openai/clip-vit-base-patch32/resolve/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/special_tokens_map.json",
+        "bytes": 389,
+        "sha256": "f8c0d6c39aee3f8431078ef6646567b0aba7f2246e9c54b8b99d55c22b707cbf"
+      },
+      "tokenizer.json": {
+        "url": "https://huggingface.co/openai/clip-vit-base-patch32/resolve/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/tokenizer.json",
+        "bytes": 2224041,
+        "sha256": "b556ac8c99757ffb677208af34bc8c6721572114111a6e0aaf5fa69ff0b8d842"
+      },
+      "tokenizer_config.json": {
+        "url": "https://huggingface.co/openai/clip-vit-base-patch32/resolve/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/tokenizer_config.json",
+        "bytes": 592,
+        "sha256": "34b7336e4bee12e0a9730eaf5189f582ef3c3eea5027f65730e5717256755aad"
+      },
+      "vocab.json": {
+        "url": "https://huggingface.co/openai/clip-vit-base-patch32/resolve/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/vocab.json",
+        "bytes": 862328,
+        "sha256": "5047b556ce86ccaf6aa22b3ffccfc52d391ea4accdab9c2f2407da5b742d4363"
+      }
+    }
+  },
+  "coco": {
+    "id": "phiyodr/coco2017",
+    "revision": "036f3f8291db64d17faad9b09e59dd30bb65c4d7",
+    "license": "See upstream terms",
+    "url": "https://huggingface.co/datasets/phiyodr/coco2017",
+    "siblings": [
+      ".gitattributes",
+      "README.md",
+      "data/train-00000-of-00001-0084e041f1902997.parquet",
+      "data/validation-00000-of-00001-e3c37e369512a3aa.parquet"
+    ],
+    "files": {
+      "data/validation-00000-of-00001-e3c37e369512a3aa.parquet": {
+        "url": "https://huggingface.co/datasets/phiyodr/coco2017/resolve/036f3f8291db64d17faad9b09e59dd30bb65c4d7/data/validation-00000-of-00001-e3c37e369512a3aa.parquet",
+        "bytes": 1261075,
+        "sha256": "9f3d4cb8ef3f54f1d7b3ae6e023f753d5d2320185f6bf2348236dbbe2af23182"
+      }
+    }
+  }
+}

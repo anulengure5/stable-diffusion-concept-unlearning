@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore measured style suppression and retention in a matched Stable Diffusion v1.4 experiment.">
+  <meta name="theme-color" content="#fbf8f2">
+  <title>Concept Unlearning | Stable Diffusion Study</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="data.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#results">Skip to results</a>
+  <header class="header shell">
+    <a class="brand" href="#top"><span class="mark" aria-hidden="true"></span>Concept Unlearning</a>
+    <nav aria-label="Main"><a href="#results">Results</a><a href="#gallery">Images</a><a href="#method">Method</a></nav>
+  </header>
+  <main id="top">
+    <section class="hero shell" aria-labelledby="title">
+      <div>
+        <p class="kicker">Stable Diffusion v1.4 · Matched evaluation</p>
+        <h1 id="title">Can a diffusion model forget a style?</h1>
+        <p class="lede">We edited Stable Diffusion to suppress Van Gogh and Pablo Picasso styles, then measured how much it retained. Explore the scores and the images behind them.</p>
+        <a class="button" href="#results">Explore results</a>
+      </div>
+      <aside class="hero-card" aria-label="Van Gogh held-out result">
+        <p class="kicker">Van Gogh · 16 matched prompts</p>
+        <p class="hero-metric">Target-style reproduction</p>
+        <div class="beans">
+          <div class="bean base"><strong id="hero-base">100%</strong><span>Unedited base</span></div>
+          <div class="bean esd"><strong id="hero-esd">43.8%</strong><span>ESD-x edit</span></div>
+        </div>
+        <p class="hero-note">Measured by CLIP. Lower is better for the targeted style.</p>
+      </aside>
+    </section>
+
+    <section id="results" class="section shell" aria-labelledby="results-heading">
+      <div class="section-heading"><h2 id="results-heading">Explore the results</h2><p>Start with the full held-out comparison, or switch to the smaller Van Gogh subset shared by all four methods.</p></div>
+      <div class="dashboard">
+        <div class="controls">
+          <label for="cohort">Comparison
+            <select id="cohort">
+              <option value="Pablo Picasso">Pablo Picasso · held-out</option>
+              <option value="Van Gogh" selected>Van Gogh · held-out</option>
+              <option value="fourWay">Van Gogh · four-way subset</option>
+            </select>
+          </label>
+          <label for="metric">Metric
+            <select id="metric">
+              <option value="reproduction">Target-style reproduction</option>
+              <option value="retention">Retained-style accuracy</option>
+              <option value="alignment">COCO prompt alignment</option>
+            </select>
+          </label>
+        </div>
+        <div class="chart" aria-live="polite">
+          <div class="chart-heading"><div><h3 id="chart-title">Target-style reproduction</h3><p id="chart-detail"></p></div><span id="chart-n" class="count"></span></div>
+          <div id="chart-rows" class="chart-rows"></div>
+          <p id="chart-note" class="chart-note"></p>
+        </div>
+        <noscript><p class="chart-note">Enable JavaScript for the explorer. The measured tables are available in the downloads below.</p></noscript>
+      </div>
+      <div class="findings">
+        <article><h3>Stronger suppression</h3><p>ESD-x yielded the lowest target reproduction on both held-out artist cohorts.</p></article>
+        <article><h3>Stronger retention</h3><p>UCE scored 100% on both matched retained-style cohorts, with a closed-form edit.</p></article>
+        <article><h3>A competitive baseline</h3><p>On eight shared Van Gogh prompts, ESD-x reproduced the target twice, the negative prompt three times, and UCE four times.</p></article>
+      </div>
+    </section>
+
+    <section id="gallery" class="gallery-band" aria-labelledby="gallery-heading">
+      <div class="section shell">
+        <div class="section-heading"><h2 id="gallery-heading">See what changed</h2><p>Original image grids from the completed run, with the same prompt and seed across base, ESD-x, and UCE.</p></div>
+        <div class="gallery">
+          <div class="controls gallery-controls">
+            <label for="artist">Artist<select id="artist"><option>Van Gogh</option><option>Pablo Picasso</option></select></label>
+            <label for="gallery-type">Image set
+              <select id="gallery-type">
+                <option value="fixed_pairs">Predetermined examples</option>
+                <option value="best_worst">Strongest and weakest score changes</option>
+                <option value="failures">Flagged or unavailable outputs</option>
+              </select>
+            </label>
+            <button class="button secondary" id="enlarge" type="button">Enlarge grid</button>
+          </div>
+          <figure>
+            <img id="gallery-image" loading="lazy" src="assets/figures/van_gogh_fixed_pairs.png" alt="Matched Van Gogh images from base, ESD-x, and UCE">
+            <figcaption id="gallery-caption">Predetermined matched examples. Prompt text and seeds appear in the grid.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="method" class="section shell" aria-labelledby="method-heading">
+      <div class="section-heading"><h2 id="method-heading">How the study ran</h2><p>Each edit started from the same base checkpoint. Development prompts set the edit parameters before the held-out prompts were scored.</p></div>
+      <dl class="methods">
+        <div><dt>ESD-x</dt><dd>Fine-tuned cross-attention with the original model as teacher. The chosen checkpoint used 200 steps.</dd></div>
+        <div><dt>UCE</dt><dd>Updated cross-attention key and value projections using a closed-form solve. The chosen regularization was λ = 0.5.</dd></div>
+        <div><dt>Negative prompt</dt><dd>Generated images from the base model with “Van Gogh” as a negative prompt. The comparison used eight valid pairs per group.</dd></div>
+        <div><dt>Evaluation</dt><dd>Generated at 512 × 512 with 25 DDIM steps and guidance 7.5. CLIP scored target style, retained style, and COCO caption alignment.</dd></div>
+      </dl>
+      <div class="limits"><h3>Reading the scores</h3><p>CLIP is a proxy for style and human review is pending. The reports record flagged and unavailable outputs separately. The four-way subset has only eight pairs per group.</p></div>
+      <details class="detail"><summary>View the development sweep</summary><img loading="lazy" src="assets/figures/ablation_pareto.png" alt="Measured retention and suppression across UCE regularization and ESD checkpoint settings"></details>
+    </section>
+
+    <section class="section files shell" aria-labelledby="files-heading">
+      <div class="section-heading"><h2 id="files-heading">Inspect the run</h2><p>Download the measurements behind the explorer or read the recorded methodology.</p></div>
+      <div class="file-links">
+        <a href="assets/report.md" download>Run report</a>
+        <a href="assets/summary.csv" download>Held-out metrics</a>
+        <a href="assets/four_way.csv" download>Four-way metrics</a>
+        <a href="assets/ablation.csv" download>Development sweep</a>
+        <a id="repo-link" href="assets/notebook.ipynb" download>Kaggle notebook</a>
+      </div>
+      <p class="sources"><a href="https://arxiv.org/abs/2303.07345">ESD paper</a> · <a href="https://arxiv.org/abs/2308.14761">UCE paper</a> · <a href="https://huggingface.co/CompVis/stable-diffusion-v1-4">SD v1.4 model card</a></p>
+    </section>
+  </main>
+  <footer class="footer shell"><span class="brand"><span class="mark" aria-hidden="true"></span>Concept Unlearning</span><a href="#top">Back to top</a></footer>
+  <dialog id="image-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-heading"><h2 id="dialog-title">Matched images</h2><form method="dialog"><button type="submit" class="button secondary">Close</button></form></div>
+    <img id="dialog-image" alt="">
+  </dialog>
+</body>
+</html>

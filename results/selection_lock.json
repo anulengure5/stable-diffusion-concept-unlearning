@@ -1,0 +1,31 @@
+{
+  "selection_target": "Van Gogh",
+  "detector": "fixed multiclass CLIP top-1",
+  "method_settings": {
+    "Van Gogh": {
+      "uce": {
+        "variant": "lambda_0.5",
+        "patch_sha256": "57daba11eb22847b3f7f772372513afa767938f70b49196fb05f2298b0cc299a"
+      },
+      "esd": {
+        "variant": "step_200",
+        "patch_sha256": "f68bb06fd4b45b0c2efd3662147176124ebe7e6022bbfafbd8985abf18fc7051"
+      }
+    },
+    "Pablo Picasso": {
+      "uce": {
+        "variant": "lambda_0.5",
+        "patch_sha256": "878d1c43ff9dcb72cba2e55ec3a8b7fe01af15a9c144279aed7d69e59c2f0d62"
+      },
+      "esd": {
+        "variant": "step_200",
+        "patch_sha256": "b471d9a2296fee5dad20145f17eb261d4342feacaebdb220c26737bbb50d7f15"
+      }
+    }
+  },
+  "split_sha256": "c988a2f0c45b9fbc32d094ce3f1b7a3fc5e31d922982a2c8f77598251598bb7b",
+  "dev_trials_sha256": "a12b7f6d4d6783d272cd53f61d4a8141d76d005a8882ca2caacafba72ace3a14",
+  "selection_rule": "max suppression under 0.15 retain / 0.03 CLIP drop; else min violation",
+  "utc": "2026-12-25T19:24:58+00:00",
+  "reduced_scope": false
+}

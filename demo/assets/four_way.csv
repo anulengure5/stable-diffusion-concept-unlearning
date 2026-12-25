@@ -1,0 +1,5 @@
+method,target_n,reproduction,retain_n,retention,coco_n,mean_clip_cosine
+base,8,1.0,8,0.875,8,0.30617280304431915
+esd,8,0.25,8,0.875,8,0.3029874414205551
+uce,8,0.5,8,1.0,8,0.30643222108483315
+negative_prompt,8,0.375,8,1.0,8,0.29343757405877113
